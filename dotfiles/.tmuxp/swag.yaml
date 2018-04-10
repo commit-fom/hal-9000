@@ -16,8 +16,8 @@ windows:
       - make run_web
     - shell_command:
       - make run_worker
-    - shell_command:
-      focus: true
+    - focus: true
+      shell_command:
     - shell_command:
       - cd ../swag-bot
       - make run
